@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* EchoFeeds Dark Theme - Primary Colors */
+    --background: 235 45% 12%;
+    --foreground: 0 0% 98%;
+
+    /* Card backgrounds - slightly lighter than main background */
+    --card: 235 40% 16%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 235 40% 16%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary - Deep blue/purple */
+    --primary: 235 45% 25%;
+    --primary-foreground: 0 0% 98%;
+
+    /* Secondary - Medium blue/purple */
+    --secondary: 235 40% 32%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted - for subtle backgrounds */
+    --muted: 235 35% 20%;
+    --muted-foreground: 220 15% 65%;
+
+    /* Accent - Bright Cyan/Teal */
+    --accent: 180 100% 50%;
+    --accent-foreground: 235 45% 12%;
+
+    /* Accent secondary - Teal variant */
+    --accent-secondary: 174 72% 56%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders - subtle */
+    --border: 235 30% 25%;
+    --input: 235 30% 25%;
+    --ring: 180 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(235, 45%, 12%) 0%, hsl(235, 40%, 25%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(180, 100%, 50%) 0%, hsl(174, 72%, 56%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(235, 40%, 16%) 0%, hsl(235, 35%, 20%) 100%);
+
+    /* Shadows with cyan glow */
+    --shadow-accent: 0 0 20px hsl(180 100% 50% / 0.3);
+    --shadow-card: 0 4px 20px hsl(235 45% 8% / 0.5);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,19 @@
+project_id = "kafxcgdfepylvtedakdi"
+
+[functions.profiles]
+verify_jwt = true
+
+[functions.liked-articles]
+verify_jwt = true
+
+[functions.read-later-articles]
+verify_jwt = true
+
+[functions.news-aggregator]
+verify_jwt = false
+
+[functions.admin-users]
+verify_jwt = true
+
+[functions.ai-chat]
+verify_jwt = true
